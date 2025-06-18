@@ -31,7 +31,7 @@
 |231|:x:|:x:|||
 |232|:x:|:x:|||
 |235|:x:|:x:|||
-|250|:x:|:x:|||
+|250|:white_check_mark:|:warning:|Play SE|QMediaPlayer does not have pitch or pan|
 |251|:x:|:x:|||
 |282|:x:|:x:|||
 |301|:x:|:x:|||
